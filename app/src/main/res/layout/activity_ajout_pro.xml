@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AjoutProActivity"
+    android:background="#F5F7FA"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1565C0"
+        android:text="Nouveau Professionnel"
+        android:textColor="#FFFFFF"
+        android:padding="18dp"
+        android:textSize="20sp"
+        android:textStyle="bold"/>
+    
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <EditText
+                android:id="@+id/etNom"
+                android:hint="Nom"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <EditText
+                android:id="@+id/etPrenom"
+                android:layout_marginTop="10dp"
+                android:hint="Prénom"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="15dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Type de métier"
+                android:textStyle="bold"
+                android:textSize="16sp"/>
+
+            <Spinner
+                android:id="@+id/spTypeMetier"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"/>
+
+            <EditText
+                android:id="@+id/etAdresse"
+                android:layout_marginTop="10dp"
+                android:hint="Adresse (rue)"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/etCodePostal"
+                    android:layout_marginTop="10dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="10dp"
+                    android:inputType="number"
+                    android:hint="Code Postal"/>
+
+                <EditText
+                    android:id="@+id/etVille"
+                    android:layout_marginTop="10dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Ville"/>
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/etMail"
+                android:hint="Adresse Mail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textEmailAddress"
+                android:layout_marginTop="10dp"/>
+
+            <EditText
+                android:id="@+id/etTel"
+                android:hint="Numéro de Téléphone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="phone"
+                android:layout_marginTop="10dp"/>
+
+            <Button
+                android:id="@+id/btnEnregistrerPro"
+                android:layout_marginTop="24dp"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="Enregistrer le professionnel"
+                android:backgroundTint="#1565C0"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textSize="16sp"/>
+
+            <Button
+                android:id="@+id/btnRetourPro"
+                android:layout_marginTop="12dp"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="Retour"
+                android:backgroundTint="#FFFFFF"
+                android:textColor="#1565C0"
+                android:textSize="16sp"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
